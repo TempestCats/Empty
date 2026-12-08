@@ -57,11 +57,11 @@ export const musicPlayerConfig: MusicPlayerConfig = {
 				lrc: "",
 			},
 			{
-				name: "是你",
-				artist: "梦然",
-				url: "/assets/music/是你 - 梦然.flac",
-				cover: "/assets/music/cover/是你-Single-600.jpg",
-				lrc: "/assets/music/lrc/是你 - 梦然.lrc",
+				name: "潮鳴り",
+				artist: "折戸伸治",
+				url: "/assets/music/潮鳴り (潮鸣) - 折戸伸治.mp3",
+				cover: "/assets/music/cover/109951171268737495.jpg",
+				lrc: "/assets/music/lrc/潮鳴り (潮鸣) - 折戸伸治.lrc",
 			},
 			{
 				name: "shelter",
